@@ -1,0 +1,17 @@
+# Build & cache artifacts
+/.blood-cache/
+/target/
+/dist/
+/build/
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+
+# Local scratch & editor files
+.DS_Store
+*.swp
+*.swo
+.env
+.env.local
